@@ -2,8 +2,8 @@ buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go v1.36.11-202604152011
 buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go v1.36.11-20260415201107-50325440f8f2.1/go.mod h1:tvtbpgaVXZX4g6Pn+AnzFycuRK3MOz5HJfEGeEllXYM=
 github.com/IBM/fp-go/v2 v2.13.4 h1:W5xCzgsWfklHJCZxqaDp2ddLl6i7qWk/y5NIab7hEwQ=
 github.com/IBM/fp-go/v2 v2.13.4/go.mod h1:FOIrMSfoFLsaZ3tjFoo2EX1CjdbSm0l0047RcuLHGSw=
-github.com/OpenRouterTeam/go-sdk v0.9.116 h1:svJi4iZX+t1jriXOjErMAFuEZ9Zz37DKrrgDPH9g5qg=
-github.com/OpenRouterTeam/go-sdk v0.9.116/go.mod h1:4a0ze9dCIvO81DQGO5ZmCZsHLCmglMwwp8pZfKkEicE=
+github.com/OpenRouterTeam/go-sdk v0.9.158 h1:IfRNbwqsqeXC3Ml8xIdwbzoIbR0WNMq0URwlPa1JicY=
+github.com/OpenRouterTeam/go-sdk v0.9.158/go.mod h1:4a0ze9dCIvO81DQGO5ZmCZsHLCmglMwwp8pZfKkEicE=
 github.com/PuerkitoBio/goquery v1.14.0 h1:kfHPaR71dOh6TD4SS4g2bjN1MTYx8nUdLzb1xcJbiTU=
 github.com/PuerkitoBio/goquery v1.14.0/go.mod h1:XUxFiysSccNd2XFo0qKyhEzGlshiP21eN+7JgWvXWQc=
 github.com/andybalholm/cascadia v1.3.5 h1:RLjq12WJy58dN6eCIQrz0bAGZkztHWsEPFxP53Y7Ms8=
